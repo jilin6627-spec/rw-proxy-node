@@ -1,0 +1,13 @@
+{
+  "name": "rw-proxy-node",
+  "version": "1.0.0",
+  "description": "Secure HTTPS/HTTP Proxy for Railway",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "http-proxy": "^1.18.1",
+    "basic-auth": "^2.0.1"
+  }
+}
